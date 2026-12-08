@@ -1,0 +1,1 @@
+fastapi==0.115.12\nuvicorn[standard]==0.34.2\npython-multipart==0.0.20\nfaster-whisper==1.1.1\ndeep-translator==1.11.4\nedge-tts==7.0.2\n
